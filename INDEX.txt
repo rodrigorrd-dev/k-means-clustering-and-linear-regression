@@ -1,0 +1,214 @@
+📦 PACKAGE COMPLETO - MACHINE LEARNING PRÁTICO
+================================================
+
+Criado em: 05/05/2026
+Autor: Rodrigo Rodrigues
+Tema: Algoritmos de Aprendizado de Máquina Supervisionado e Não Supervisionado
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📚 ARQUIVOS INCLUSOS
+
+1. APRESENTAÇÃO (Slides)
+   ├─ Algoritmos_ML_Supervisionado_Nao_Supervisionado.pptx (10 slides)
+   ├─ Algoritmos_ML_Supervisionado_Nao_Supervisionado.pdf
+   └─ Slide individual (JPG): slide-01.jpg até slide-10.jpg
+
+2. SCRIPTS PYTHON EXECUTÁVEIS ⭐
+   ├─ prever_notas.py (Regressão Linear - Supervisionado)
+   └─ kmeans_clustering.py (K-Means Clustering - Não Supervisionado)
+
+3. DADOS (CSV com dados rotulados)
+   ├─ dados_estudo.csv (18 exemplos para regressão)
+   └─ dados_clientes.csv (30 exemplos para clustering)
+
+4. GRÁFICOS RESULTANTES
+   ├─ grafico_regressao.png (Scatter + Linha de Regressão)
+   └─ kmeans_resultado.png (Clustering + Método do Cotovelo)
+
+5. DOCUMENTAÇÃO 📖
+   ├─ README.md (Instruções de uso)
+   ├─ GUIA_BOAS_PRATICAS.md (Conceitos e dicas)
+   ├─ requirements.txt (Dependências Python)
+   └─ INDEX.txt (Este arquivo)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🚀 INÍCIO RÁPIDO (3 PASSOS)
+
+PASSO 1: Instalar dependências
+$ pip install -r requirements.txt
+
+PASSO 2: Executar script de regressão
+$ python3 prever_notas.py
+
+PASSO 3: Executar script de clustering
+$ python3 kmeans_clustering.py
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📊 RESUMO DOS SCRIPTS
+
+┌─ SCRIPT 1: prever_notas.py ─────────────────────────────────────┐
+│                                                                  │
+│ Tipo: SUPERVISIONADO (Regressão Linear)                          │
+│ Objetivo: Prever notas baseado em horas de estudo               │
+│ Dataset: dados_estudo.csv (18 exemplos)                         │
+│                                                                  │
+│ Funcionalidades:                                                │
+│  ✓ Carrega dados de CSV                                         │
+│  ✓ Treina modelo de regressão linear                            │
+│  ✓ Mostra métricas (R², MAE, RMSE)                              │
+│  ✓ Faz previsões automáticas                                    │
+│  ✓ Permite previsões interativas                                │
+│  ✓ Gera gráfico profissional                                    │
+│                                                                  │
+│ Resultado esperado:                                             │
+│  • R² Score: 0.9814 (Excelente!)                                │
+│  • Equação: nota = 6.3127 * horas + 41.2663                     │
+│  • Erro Médio: 1.94 pontos                                      │
+│                                                                  │
+└──────────────────────────────────────────────────────────────────┘
+
+┌─ SCRIPT 2: kmeans_clustering.py ────────────────────────────────┐
+│                                                                  │
+│ Tipo: NÃO SUPERVISIONADO (K-Means Clustering)                   │
+│ Objetivo: Agrupar clientes por comportamento                    │
+│ Dataset: dados_clientes.csv (30 exemplos)                       │
+│                                                                  │
+│ Funcionalidades:                                                │
+│  ✓ Cria dataset aleatório se não existir                        │
+│  ✓ Normaliza dados automaticamente                              │
+│  ✓ Encontra k ótimo (Método do Cotovelo)                        │
+│  ✓ Treina modelo K-Means                                        │
+│  ✓ Analisa clusters                                             │
+│  ✓ Permite previsões interativas                                │
+│  ✓ Gera visualizações                                           │
+│                                                                  │
+│ Resultado esperado:                                             │
+│  • Clusters encontrados: 6                                      │
+│  • Silhueta Score: 0.411                                        │
+│  • Análise por segmento de cliente                              │
+│                                                                  │
+└──────────────────────────────────────────────────────────────────┘
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📈 O QUE VOCÊ VAI APRENDER
+
+✓ Regressão Linear (prever valores contínuos)
+✓ K-Means Clustering (agrupar dados sem rótulos)
+✓ Normalização de dados
+✓ Avaliação de modelos (R², MAE, RMSE, Silhueta)
+✓ Visualização com Matplotlib
+✓ Manipulação de dados com Pandas
+✓ Machine Learning com scikit-learn
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+💡 DICAS IMPORTANTES
+
+1. Os scripts são comentados! Leia o código para entender cada passo.
+
+2. Mudar os dados:
+   - Edite dados_estudo.csv com seus próprios dados
+   - Execute novamente: python3 prever_notas.py
+   - Veja como o modelo muda!
+
+3. Usar em produção:
+   - Salve o modelo treinado (pickle)
+   - Carregue para fazer previsões (sem treinar novamente)
+   - Simples com joblib ou pickle
+
+4. Entender os resultados:
+   - R² = 0.9814 significa que o modelo explica 98.14% da variância
+   - MAE = 1.94 significa erro médio de 1.94 pontos
+   - Ótimos resultados = boa relação linear entre variáveis
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🐛 TROUBLESHOOTING
+
+Erro: "No module named 'pandas'"
+→ pip install pandas
+
+Erro: "File not found: dados_estudo.csv"
+→ Verifique se o arquivo está no mesmo diretório do .py
+
+Erro: No gráfico aparecendo
+→ Descomente plt.show() no final do script (só funciona com display)
+
+Script lento
+→ Aumente n_clusters no K-Means ou reduza dados
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📚 ESTRUTURA DO PROJETO
+
+```
+seu_projeto/
+├── prever_notas.py              ← Executar este
+├── kmeans_clustering.py         ← Ou este
+├── dados_estudo.csv
+├── dados_clientes.csv
+├── requirements.txt
+├── grafico_regressao.png        ← Gerado automaticamente
+├── kmeans_resultado.png         ← Gerado automaticamente
+├── README.md
+├── GUIA_BOAS_PRATICAS.md
+└── INDEX.txt (este arquivo)
+```
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🎯 PRÓXIMOS PASSOS
+
+1. Abra o terminal/prompt
+2. Navegue até a pasta dos arquivos
+3. Execute: pip install -r requirements.txt
+4. Execute: python3 prever_notas.py
+5. Siga as instruções na tela
+6. Veja os resultados e gráficos!
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+❓ PERGUNTAS FREQUENTES
+
+P: Posso modificar os dados?
+R: Sim! Edite o CSV e execute novamente. O modelo se adapta!
+
+P: Como coloco meus próprios dados?
+R: Crie um CSV com as mesmas colunas e substitua o arquivo.
+
+P: Os scripts funcionam em Windows?
+R: Sim! Apenas use: python prever_notas.py (sem o 3)
+
+P: Posso usar outros algoritmos?
+R: Sim! Mude LinearRegression por RandomForestRegressor, SVR, etc.
+
+P: Preciso de GPU?
+R: Não! Estes scripts usam CPU. Dados são pequenos.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📞 CONTATO & CRÉDITOS
+
+Criado por: Rodrigo Rodrigues
+Para apresentação: Algoritmos de Aprendizado de Máquina
+Disciplina: [Insira sua disciplina]
+Turma: [Insira sua turma]
+
+Tecnologias usadas:
+• Python 3
+• scikit-learn
+• pandas
+• matplotlib
+• numpy
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+✅ PRONTO PARA COMEÇAR? Execute:
+
+python3 prever_notas.py
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
